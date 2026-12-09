@@ -32,7 +32,7 @@
     "bootstrap-icons": "^1.13.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-router-dom": "^7.18.3"
+    "react-router-dom": "^7.18.5"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
@@ -65,7 +65,8 @@
   "pnpm": {
     "overrides": {
       "source-map-js": ">=1.2.2",
-      "@typescript-eslint/typescript-estree>minimatch": "^11.0.1"
+      "@typescript-eslint/typescript-estree>minimatch": "^11.0.1",
+      "eslint>cross-spawn": "^7.1.1"
     }
   }
 }
