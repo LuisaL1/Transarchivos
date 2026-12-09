@@ -1,6 +1,17 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/levantamiento-de-inventario", "destination": "/servicios/levantamiento-de-inventario", "permanent": true },
+    { "source": "/programa-de-gestion-documental-pgd", "destination": "/servicios/programa-de-gestion-documental", "permanent": true },
+    { "source": "/custodia-de-medios-magneticos", "destination": "/servicios/custodia-de-medios-magneticos", "permanent": true },
+    { "source": "/custodia-de-archivos", "destination": "/servicios/custodia-de-archivos", "permanent": true },
+    { "source": "/digitalizacion-de-documentos", "destination": "/servicios/digitalizacion-de-documentos", "permanent": true },
+    { "source": "/destruccion-de-documentos", "destination": "/servicios/destruccion-de-documentos", "permanent": true },
+    { "source": "/microfilmacion-de-archivos", "destination": "/servicios/microfilmacion-de-archivos", "permanent": true },
+    { "source": "/servicio-inhouse", "destination": "/servicios/servicio-inhouse", "permanent": true },
+    { "source": "/servicio-inmediato", "destination": "/servicios/servicio-inmediato", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/((?!chat-asesor).*)",

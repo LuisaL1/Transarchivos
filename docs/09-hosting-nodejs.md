@@ -11,7 +11,7 @@ hace todo lo que antes hacía Vercel:
 | `/x/`, `/x.html` e `/index` → `/x` | `server/server.mjs` (redirección 308) |
 | 404 real | `dist/404.html` con estado 404 |
 | Cabeceras (CSP, HSTS, caché…) | `hosting/headers.json` (la del chat, aparte para `/chat-asesor`) |
-| Redirecciones | `redirects` de `hosting/headers.json` (hoy vacío; ahí van las del sitio anterior, `docs/06-seo.md`) |
+| Redirecciones | `redirects` de `hosting/headers.json` (incluye las rutas de servicios del sitio anterior, `docs/06-seo.md`) |
 | Formularios | `/api/contact` → `api/contact.mjs` (Brevo) |
 | Cotizador | `/api/ticket` → `api/ticket.mjs` (Zoho Desk) |
 | Compresión | `.br`/`.gz` que deja `pnpm build` (`scripts/precompress.mjs`) |

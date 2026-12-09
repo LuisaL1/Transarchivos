@@ -89,8 +89,10 @@ export function createHandler({
       }
 
       // 2) Redirecciones de hosting/headers.json
+      const redirectPath = url.pathname.replace(/\/+$/, "") || "/";
       for (const r of redirects)
-        if (r.re.test(url.pathname)) return redirect(res, r.permanent ? 308 : 307, r.destination, base);
+        if (r.re.test(url.pathname) || r.re.test(redirectPath))
+          return redirect(res, r.permanent ? 308 : 307, r.destination, base);
 
       // 3) Funciones de api/
       if (url.pathname === "/api" || url.pathname.startsWith("/api/")) {
