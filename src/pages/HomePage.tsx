@@ -19,23 +19,16 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { QuoteSimulator } from "@/components/sections/QuoteSimulator";
 import { ServiceCard } from "@/components/sections/ServiceCard";
 import { SolucionesSection } from "@/components/sections/SolucionesSection";
-import { Logo } from "@/components/ui/Brand";
 import { Bi, BiTile } from "@/components/ui/Icons";
 import { FolderDivider, SectionDecor } from "@/components/ui/SectionDecor";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { WHATSAPP_LABEL, whatsappUrl } from "@/data/contact";
+import { SOCIAL } from "@/data/social";
 import { useLang } from "@/i18n";
 import { useContent } from "@/i18n/content";
 import { useHomeUi } from "@/i18n/home";
 import { C } from "@/styles/tokens";
 
-const SOCIAL = [
-  { n: "LinkedIn", ic: "linkedin", u: "https://linkedin.com/company/transarchivos-ltda01" },
-  { n: "Facebook", ic: "facebook", u: "https://facebook.com/profile.php?id=61569443213087" },
-  { n: "Instagram", ic: "instagram", u: "https://instagram.com/transarchivos" },
-  { n: "TikTok", ic: "tiktok", u: "https://tiktok.com/@transarchivos" },
-  { n: "YouTube", ic: "youtube", u: "https://youtube.com/@Transarchivosltda" },
-];
+
 // 4 videos reales del canal (los tres elegidos por el cliente y el más reciente; en español).
 const FEATURED_VIDEOS = [
   { id: "a_t-MWf08k8", title: "¡Evite sanciones en auditorías 2026! Cómo preparar su archivo empresarial HOY · #JoelTeLoCuenta" },
@@ -95,11 +88,6 @@ export function HomePage() {
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => () => { try { sessionStorage.setItem("ta-home-scroll", String(window.scrollY)); } catch { /* sin almacenamiento */ } }, []);
-
-  const linkHover = {
-    onMouseEnter: (e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.color = C.yellow; },
-    onMouseLeave: (e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.color = "rgba(255,255,255,0.72)"; },
-  };
 
   return (
     <div ref={pageRef} className="min-h-full" style={{ background: "#ffffff", fontFamily: "Inter, sans-serif", color: "#37352F" }}>
@@ -442,76 +430,6 @@ export function HomePage() {
 
       <div className="border-b" style={{ borderColor: C.border }} />
 
-      {/* ── PIE ───────────────────────────────────────────────────────────── */}
-      <footer style={{ background: C.indigo }}>
-        <div className="max-w-6xl mx-auto px-6 py-14">
-          <div className="grid md:grid-cols-4 gap-10 mb-10">
-            <div>
-              <Logo size="sm" light />
-              <p className="mt-4 text-sm leading-relaxed max-w-xs" style={{ color: "rgba(255,255,255,0.72)" }}>{h.footer.text}</p>
-            </div>
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider mb-4" style={{ color: C.yellow, fontFamily: "Montserrat, sans-serif" }}>{h.footer.services}</p>
-              <ul className="space-y-2.5">
-                {services.map(s => (
-                  <li key={s.slug}>
-                    <Link to={lp(`/servicios/${s.slug}`)} className="text-sm transition-colors" style={{ color: "rgba(255,255,255,0.72)" }} {...linkHover}>
-                      {s.title}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider mb-4" style={{ color: C.yellow, fontFamily: "Montserrat, sans-serif" }}>{h.footer.company}</p>
-              <ul className="space-y-2.5">
-                {h.footer.links.map(item => (
-                  <li key={item.label}>
-                    <Link to={lp(item.to)} className="text-sm transition-colors" style={{ color: "rgba(255,255,255,0.72)" }} {...linkHover}>
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider mb-4" style={{ color: C.yellow, fontFamily: "Montserrat, sans-serif" }}>{h.footer.contact}</p>
-              <ul className="space-y-3">
-                <li className="flex items-start gap-2.5 text-sm" style={{ color: "rgba(255,255,255,0.72)" }}>
-                  <Bi n="geo-alt-fill" size={14} color={C.yellow} style={{ marginTop: 3, flexShrink: 0 }} />
-                  {h.footer.address}
-                </li>
-                <li>
-                  <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="flex items-start gap-2.5 text-sm transition-colors" style={{ color: "rgba(255,255,255,0.72)" }} {...linkHover}>
-                    <Bi n="whatsapp" size={14} color={C.yellow} style={{ marginTop: 3, flexShrink: 0 }} />
-                    WhatsApp {WHATSAPP_LABEL}
-                  </a>
-                </li>
-                <li>
-                  <a href="#contacto" className="flex items-start gap-2.5 text-sm transition-colors break-all" style={{ color: "rgba(255,255,255,0.72)" }} {...linkHover}>
-                    <Bi n="envelope-fill" size={14} color={C.yellow} style={{ marginTop: 3, flexShrink: 0 }} />
-                    info@transarchivos.com
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="h-px" style={{ background: "rgba(255,255,255,0.12)" }} />
-
-          <div className="pt-6 flex flex-wrap justify-between items-center gap-4">
-            <p className="text-xs" style={{ color: "rgba(255,255,255,0.72)" }}>© {new Date().getFullYear()} Transarchivos Ltda. · Bogotá, Colombia · <Link to={lp("/politicas")} style={{ color: "#fff", fontWeight: 600 }}>{h.footer.policies}</Link> · <Link to={lp("/privacidad")} style={{ color: "#fff", fontWeight: 600 }}>{h.footer.privacy}</Link></p>
-            <div className="flex gap-2">
-              {SOCIAL.map(({ n: r, ic, u: url }) => (
-                <a key={r} href={url} target="_blank" rel="noreferrer" aria-label={r} title={r} className="flex items-center justify-center transition-all hover:-translate-y-0.5"
-                  style={{ width: 34, height: 34, borderRadius: 10, background: "rgba(255,255,255,0.1)", textDecoration: "none" }}>
-                  <Bi n={ic} size={15} color="#fff" />
-                </a>
-              ))}
-            </div>
-          </div>
-        </div>
-      </footer>
 
     </div>
   );

@@ -243,11 +243,11 @@ export const SERVICE_DETAILS: Record<string, SvcDetail> = {
   "servicio-inmediato": {
     tagline: "Acceso y respuesta prioritaria para la información crítica de sus expedientes.",
     intro: "Es la solución de atención rápida para clientes corporativos de Transarchivos que requieren consultar un documento custodiado en momentos de contingencia, requerimientos judiciales, auditorías imprevistas o cierres de negocios urgentes.",
-    about: "A través de este servicio, activamos protocolos de búsqueda acelerada en nuestro centro documental para entregar la información en dos modalidades: digitalización bajo demanda (escaneo y envío electrónico) o entrega física en sus instalaciones.",
-    stats: [{ v: "Mismo día", l: "si se radica dentro del horario de atención" }, { v: "2", l: "modalidades: digitalización bajo demanda o entrega física" }, { v: "100%", l: "trazable en cada etapa" }],
+    about: "El Servicio Inmediato se programa según el volumen y la complejidad de la solicitud. Ofrece tres modalidades: Servicio Programado 24 horas, Servicio Normal y Servicio Urgente.",
+    stats: [{ v: "3", l: "modalidades de servicio" }, { v: "24 h", l: "en el Servicio Programado 24 horas" }, { v: "100%", l: "trazable en cada etapa" }],
     benefitsTitle: "Beneficios para clientes activos de Transarchivos",
     benefits: [
-      "Respuesta inmediata ante contingencias y auditorías: evita sanciones, multas o pérdidas de términos legales al obtener en minutos o pocas horas los documentos solicitados por entes de control (DIAN, Superintendencias, juzgados).",
+      "Preparación para auditorías y requerimientos: coordinamos la búsqueda y entrega de los documentos solicitados según la programación acordada.",
       "Flexibilidad de entrega (física o digital): permite elegir entre un envío digital seguro para consulta instantánea desde el sistema web, o el traslado del expediente original físico.",
       "Trazabilidad y control: toda solicitud requiere autorización de los usuarios delegados de su empresa, manteniendo un registro auditable de quién pidió el archivo, la razón y el tiempo de consulta.",
     ],

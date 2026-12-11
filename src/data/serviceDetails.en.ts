@@ -208,11 +208,11 @@ const EN: Record<string, Partial<SvcDetail>> = {
   "servicio-inmediato": {
     tagline: "Priority access and response for the critical information in your files.",
     intro: "This is the fast-response solution for Transarchivos' corporate clients who need to consult a stored document during a contingency, a court requirement, an unannounced audit or an urgent business closing.",
-    about: "Through this service we activate accelerated search protocols in our document centre to deliver the information in two ways: on-demand scanning (scan and electronic delivery) or physical delivery at your premises.",
-    stats: [{ v: "Same day", l: "if filed within business hours" }, { v: "2", l: "options: on-demand scanning or physical delivery" }, { v: "100%", l: "traceable at every stage" }],
+    about: "The service is scheduled according to the volume and complexity of the request. It offers three options: Scheduled 24-hour Service, Standard Service and Urgent Service.",
+    stats: [{ v: "3", l: "service options" }, { v: "24 h", l: "with Scheduled 24-hour Service" }, { v: "100%", l: "traceable at every stage" }],
     benefitsTitle: "Benefits for active Transarchivos clients",
     benefits: [
-      "Immediate response to contingencies and audits: avoids penalties, fines or missed legal deadlines by obtaining in minutes or a few hours the documents requested by regulators (DIAN, Superintendences, courts).",
+      "Preparation for audits and requests: we coordinate retrieval and delivery of the requested records according to the agreed schedule.",
       "Flexible delivery (physical or digital): choose between a secure digital delivery for instant consultation from the web system, or the transfer of the original physical file.",
       "Traceability and control: every request requires authorisation from your company's delegated users, keeping an auditable record of who requested the file, why and for how long.",
     ],

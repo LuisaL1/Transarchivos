@@ -6,6 +6,7 @@ import { AnalyticsTracker, CookieBanner } from "@/components/layout/Analytics";
 import { SeoHead } from "@/components/layout/SeoHead";
 import { ContactModal } from "@/components/layout/ContactModal";
 import { ChatLauncher } from "@/components/chat/ChatLauncher";
+import { SiteFooter } from "@/components/layout/SiteFooter";
 import { HomePage } from "@/pages/HomePage";
 import { lazyNamed } from "@/lib/lazyPage";
 import { LANGS, localize } from "@/i18n";
@@ -59,6 +60,7 @@ export default function App() {
         <Route key={`${l}-404`} path={l === "es" ? "*" : `${localize("/", l)}/*`} element={<NotFoundPage />} />,
       ])}
     </Routes>
+    <SiteFooter />
     </Suspense>
     <CookieBanner />
     <ContactModal />

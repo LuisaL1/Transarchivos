@@ -22,7 +22,7 @@ const es = {
     trust: ["Ley 594 de 2000 (Ley General de Archivos)", "Ley 2106 de 2019 (Ley Antitrámites)", "Programa de Gestión Documental (PGD)", "Ley 527 de 1999 (Comercio Electrónico)"],
   },
   diagnostic: {
-    badge: "Visita de cortesía gratuita", titleA: "", titleMark: "Visita de cortesía gratuita", titleB: " a su archivo antes de cualquier intervención",
+    badge: "Visita de cortesía gratuita", titleA: "", titleMark: "Visita de cortesía", titleB: " para evaluación de su archivo",
     text: "Antes de ejecutar cualquier proceso, evaluamos técnicamente el estado actual de su archivo documental. Y según su solicitud realizamos la cotización.",
     steps: [
       { t: "Revisión inicial", d: "Revisamos y evaluamos el estado actual de su fondo documental en sus instalaciones." },
@@ -67,7 +67,7 @@ const es = {
   why: [
     // Textos enviados por el cliente por WhatsApp (30 oct. 2026)
     { ic: "shield-check", t: "Cumplimiento normativo", d: "Operamos bajo la Ley 594 de 2000 y la Ley Antitrámites 962, artículo 28." },
-    { ic: "camera-video-fill", t: "Custodia con vigilancia 24/7", d: "Centro documental con CCTV, control de acceso y monitoreo." },
+    { ic: "camera-video-fill", t: "Custodia con vigilancia 24/7", d: "Centro documental con vigilancia por CCTV." },
     { ic: "tag-fill", t: "Precios competitivos", d: "Soluciones documentales a precios competitivos, con el respaldo y la calidad que su empresa necesita." },
     { ic: "lightning-charge-fill", t: "Rapidez y oportunidad", d: "Respondemos a sus necesidades con agilidad y oportunidad, brindando soluciones cuando su empresa las necesita." },
     { ic: "award-fill", t: "Trayectoria desde 1983", d: "Pioneros de la gestión documental en Colombia, con más de 40 años de experiencia." },
@@ -100,7 +100,7 @@ const en: HomeUi = {
     trust: ["Law 594 of 2000 (General Archives Law)", "Law 2106 of 2019 (Anti-red-tape Law)", "Records Management Program (PGD)", "Law 527 of 1999 (Electronic Commerce)"],
   },
   diagnostic: {
-    badge: "Courtesy visit", titleA: "", titleMark: "Courtesy visit", titleB: " to your archive before any intervention",
+    badge: "Courtesy visit", titleA: "", titleMark: "Courtesy visit", titleB: " to assess your archive",
     text: "Before carrying out any process, we technically evaluate the current state of your document archive. According to your request, we prepare the quote.",
     steps: [
       { t: "Initial review", d: "We review and evaluate the current state of your document holdings at your premises." },
@@ -144,7 +144,7 @@ const en: HomeUi = {
   },
   why: [
     { ic: "shield-check", t: "Regulatory compliance", d: "We operate under Law 594 of 2000 and the Anti-red-tape Law 962, article 28." },
-    { ic: "camera-video-fill", t: "Storage with 24/7 surveillance", d: "Document centre with CCTV, access control and monitoring." },
+    { ic: "camera-video-fill", t: "Storage with 24/7 surveillance", d: "Document centre with CCTV surveillance." },
     { ic: "tag-fill", t: "Competitive prices", d: "Document solutions at competitive prices, with the backing and quality your company needs." },
     { ic: "lightning-charge-fill", t: "Speed and timeliness", d: "We respond to your needs with agility and timeliness, delivering solutions when your company needs them." },
     { ic: "award-fill", t: "Track record since 1983", d: "Pioneers of records management in Colombia, with more than 40 years of experience." },

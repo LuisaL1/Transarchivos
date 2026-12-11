@@ -19,7 +19,7 @@ const SVC: Record<string, SvcText> = {
     quote: { title: "Document inventory", desc: "Identification and systematic registration of your archive. A precise census of volume (linear metres/boxes), physical location and state of conservation." },
   },
   "programa-de-gestion-documental": {
-    title: "Records management program", tag: "PGD · Law 594",
+    title: "Records management program", tag: "Records Management Program (PGD) · Law 594",
     desc: "A system to manage documents throughout their life cycle: creation, use, preservation and final disposition.",
     menu: "The strategic instrument for controlling the document life cycle in compliance with Law 594.",
     card: { title: "Records Management Program (PGD)", tag: "Law 594 of 2000 · AGN guidelines", cta: "Learn more",
@@ -89,7 +89,7 @@ export const serviceItemsEn = serviceItems.map(s => ({ ...s, title: SVC[s.slug].
 
 const NORMS_EN: Record<string, [string, string]> = {
   "Ley 594 / 2000": ["General Archives Law (AGN)", "Sets the rules and principles of archival practice in Colombia: organisations must organise, preserve and dispose of their documents according to their Records Retention Schedules, under the authority of the General Archive of the Nation."],
-  "Decreto 1080 / 2015": ["PGD and the electronic document life cycle", "Single Regulatory Decree of the Culture Sector: regulates the Records Management Program (PGD), the archival instruments and the management of electronic documents throughout their life cycle."],
+  "Decreto 1080 / 2015": ["Records Management Program (PGD) and the electronic document life cycle", "Single Regulatory Decree of the Culture Sector: regulates the Records Management Program (PGD), the archival instruments and the management of electronic documents throughout their life cycle."],
   "Res. 8934 / 2014": ["Superintendence of Industry and Commerce", "Guidelines of the Superintendence of Industry and Commerce on records management and the organisation of archives for the companies it supervises."],
   "Ley Antitrámites 962 de 2005 · art. 28": ["Preservation of documents on technical media", "Article 28: books and business papers may be kept on any technical medium (such as scanning or microfilm) that guarantees their exact reproduction, for ten years."],
   "Ley 1581 / 2012": ["Personal data protection", "General personal data protection regime: governs how people's data are collected, processed and protected, including the data held in stored records."],
@@ -104,7 +104,7 @@ const SOL: Record<string, { tag: string; title: string; problem: string; desc: s
     tag: "Legal risk", title: "Compliance with Law 594 of 2000",
     problem: "Secure the evidentiary validity of your records and avoid demands from regulators.",
     desc: "We design and implement the mandatory archival instruments (Records Management Program, PGD, and Records Retention Schedules, TRD), guaranteeing strict regulatory compliance and preventing audit findings or penalties from regulatory bodies.",
-    points: ["Institutional PGD: a mandatory instrument under Decree 1080 of 2015", "Records Retention and Appraisal Schedules for managing the document life cycle", "Regulatory inventory: standardised classification under the current parameters of the General Archive of the Nation (AGN)"],
+    points: ["Institutional Records Management Program (PGD): a mandatory instrument under Decree 1080 of 2015", "Records Retention and Appraisal Schedules for managing the document life cycle", "Regulatory inventory: standardised classification under the current parameters of the General Archive of the Nation (AGN)"],
     cta: "Request a legal compliance assessment",
   },
   espacio: {
@@ -139,9 +139,9 @@ export const faqsEn = [
   { q: "How do I request a quote?", a: "In the «Request your quote» section, choose the service, answer a few questions about your archive and enter your contact details. When you submit the request, an advisor will reply with the scope and conditions. If you don't know a detail, you can tick «I don't know»." },
   { q: "How is the cost of the services calculated?", a: "It depends on the service, the volume and the condition of your archive. In storage, for example, the cost is variable and scalable: you pay for the volume you store, with no fixed costs for space or staff. That is why every quote is built with the information of your case." },
   { q: "Do you serve companies outside Bogotá?", a: "We operate mainly in Bogotá, where our headquarters and storage warehouses are located. We are open to serving companies in other Colombian cities depending on the scope of the project." },
-  { q: "Which regulations do you comply with?", a: "We work under the General Archives Law (Law 594 of 2000) and the regulations of the General Archive of the Nation, as well as Law 1581 of 2012 on personal data protection, among other rules applicable to records management." },
-  { q: "How do you protect the documents in your custody?", a: "Our document centre has 24-hour CCTV surveillance, access control and permanent environmental monitoring. You can also consult and retrieve your documents whenever you need them." },
-  { q: "Is scanning legally valid?", a: "Yes. The conversion of physical documents into digital files is done with capture, indexing and optional OCR, within the framework of Law 527 of 1999, which recognises the validity of electronic documents." },
+  { q: "Which regulations do you comply with?", a: "We work under the General Archives Law (Law 594 of 2000) and the regulations of the General Archive of the Nation, as well as Law 1581 of 2012 on personal data protection, and Article 28 of Law 962 of 2005 (Anti-red-tape Law). We also apply the regulations in force for the relevant sector." },
+  { q: "How do you protect the documents in your custody?", a: "Our document centre has 24-hour CCTV surveillance and access control. You can schedule access to and retrieval of your records as needed." },
+  { q: "Is scanning legally valid?", a: "Yes. Article 60 of the Colombian Commercial Code and Article 28 of Law 962 of 2005 allow business books and records to be kept on technical media that ensure exact reproduction. Other documents are subject to the applicable rules." },
   { q: "Do you provide proof when you destroy documents?", a: "Yes. Destruction is secure and traceable, and comes with a disposal record and a certificate of destruction, in line with Law 594 of 2000." },
   { q: "Can you work inside our premises?", a: "Yes, with the on-site service: technical archive staff work at your premises, trained and supervised by Transarchivos." },
 ];

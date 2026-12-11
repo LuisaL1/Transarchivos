@@ -38,7 +38,7 @@ function splitBenefit(b: string) {
 
 export function ServiceDetailPage() {
   const { slug: urlSlug } = useParams();
-  const { lang, lp } = useLang();
+  const { lang, lp, tr } = useLang();
   const { common, service: u } = usePagesUi();
   const { services, serviceDetails, serviceFaqs, solutions } = useContent();
   const slug = urlSlug ? slugEs(urlSlug, lang) : undefined;
@@ -342,7 +342,7 @@ export function ServiceDetailPage() {
       {/* Preguntas frecuentes del servicio (src/data/serviceFaqs.ts) */}
       <section id="preguntas" className="relative isolate overflow-hidden py-16" style={{ scrollMarginTop: 80 }}>
         <SectionDecor variant={tone.faq} flip={tone.faq === "light"} />
-        <ServiceFaqs faqs={serviceFaqs[service.slug] ?? []} serviceTitle={service.title} dark={dk("faq")} />
+        <ServiceFaqs faqs={serviceFaqs[service.slug] ?? []} serviceTitle={service.slug === "microfilmacion-de-archivos" ? tr("conversión de microfilmación a digitalización", "microfilm-to-digital conversion") : service.title} dark={dk("faq")} />
       </section>
 
       {/* Llamado final */}

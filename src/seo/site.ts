@@ -23,7 +23,7 @@ export const BRAND = {
   legalName: "Transarchivos Ltda.",
   slogan: "Gestión documental en Bogotá desde 1983",
   description:
-    "Empresa colombiana de gestión documental: levantamiento de inventario, programa de gestión documental, digitalización, custodia de archivos y medios magnéticos, microfilmación y destrucción certificada de documentos.",
+    "Empresa colombiana de gestión documental: levantamiento de inventario, programa de gestión documental, digitalización, custodia de archivos y medios técnicos, microfilmación y destrucción certificada de documentos.",
   foundingDate: "1983",
   email: "info@transarchivos.com",
   phones: ["+57 601 316 4530", "+57 324 358 6973"],

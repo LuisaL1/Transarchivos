@@ -29,8 +29,8 @@ const EN: Record<string, Omit<QConfig, "next">> = {
   "programa-de-gestion-documental": {
     volumeLabel: "Departments or units to cover", volumePlaceholder: "E.g. 6 departments", level: "Level 2 · Solution",
     fields: [
-      { key: "situacion", label: "Current situation", options: ["We have no PGD", "We have an outdated one", "We must implement one", "Not sure"] },
-      { key: "alcance", label: "Expected scope", options: ["Assessment", "PGD design", "Design and implementation", DK] },
+      { key: "situacion", label: "Current situation", options: ["We have no Records Management Program (PGD)", "We have an outdated one", "We must implement one", "Not sure"] },
+      { key: "alcance", label: "Expected scope", options: ["Assessment", "Records Management Program (PGD) design", "Design and implementation", DK] },
       { key: "acompanamiento", label: "Level of support", options: ["One-off", "Continuous during implementation", DK] },
     ],
   },

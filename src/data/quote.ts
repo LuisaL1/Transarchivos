@@ -32,8 +32,8 @@ export const quoteConfig: Record<string, QConfig> = {
     volumeLabel: "Áreas o dependencias a cubrir", volumePlaceholder: "Ej.: 6 dependencias",
     level: "Nivel 2 · Solución", next: ["levantamiento-de-inventario", "digitalizacion-de-documentos", "custodia-de-archivos"],
     fields: [
-      { key: "situacion", label: "Situación actual", options: ["No tenemos PGD", "Tenemos uno desactualizado", "Debemos implementarlo", "No estoy seguro"] },
-      { key: "alcance", label: "Alcance esperado", options: ["Diagnóstico", "Diseño del PGD", "Diseño e implementación", "No lo sé"] },
+      { key: "situacion", label: "Situación actual", options: ["No tenemos un Programa de Gestión Documental (PGD)", "Tenemos uno desactualizado", "Debemos implementarlo", "No estoy seguro"] },
+      { key: "alcance", label: "Alcance esperado", options: ["Diagnóstico", "Diseño del Programa de Gestión Documental (PGD)", "Diseño e implementación", "No lo sé"] },
       { key: "acompanamiento", label: "Nivel de acompañamiento", options: ["Puntual", "Continuo durante la implementación", "No lo sé"] },
     ],
   },

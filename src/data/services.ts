@@ -43,7 +43,7 @@ export const services: { icon: string; title: string; slug: string; tag: string;
   },
   {
     icon: "folder2-open", title: "Programa de gestión documental", slug: "programa-de-gestion-documental",
-    tag: "PGD · Ley 594", accent: C.indigo,
+    tag: "Programa de Gestión Documental (PGD) · Ley 594", accent: C.indigo,
     desc: "Sistema para manejar los documentos durante todo su ciclo de vida: creación, uso, conservación y disposición final.",
     card: { title: "Programa de Gestión Documental (PGD)", tag: "Ley 594 de 2000 · Lineamientos AGN", cta: "Más información",
       desc: "Formulamos el instrumento archivístico que regula la creación, uso, conservación y eliminación de los documentos de su compañía. Una solución estratégica alineada a la norma AGN para mantener el control total del archivo a lo largo de su ciclo de vida." },
@@ -111,7 +111,7 @@ export const services: { icon: string; title: string; slug: string; tag: string;
 // al tocar la tarjeta (pedido del cliente, oct. 2026).
 export const norms = [
   { code: "Ley 594 / 2000", name: "Ley General de Archivos (AGN)", detail: "Establece las reglas y principios de la función archivística en Colombia: las entidades deben organizar, conservar y disponer sus documentos según sus Tablas de Retención Documental, bajo la rectoría del Archivo General de la Nación." },
-  { code: "Decreto 1080 / 2015", name: "PGD y ciclo de vida del documento electrónico", detail: "Decreto Único Reglamentario del Sector Cultura: reglamenta el Programa de Gestión Documental (PGD), los instrumentos archivísticos y la gestión del documento electrónico durante todo su ciclo de vida." },
+  { code: "Decreto 1080 / 2015", name: "Programa de Gestión Documental (PGD) y ciclo de vida del documento electrónico", detail: "Decreto Único Reglamentario del Sector Cultura: reglamenta el Programa de Gestión Documental (PGD), los instrumentos archivísticos y la gestión del documento electrónico durante todo su ciclo de vida." },
   { code: "Res. 8934 / 2014", name: "Superintendencia de Industria y Comercio", detail: "Directrices de la Superintendencia de Industria y Comercio en materia de gestión documental y organización de archivos para las sociedades que vigila." },
   { code: "Ley Antitrámites 962 de 2005 · art. 28", name: "Conservación de documentos en medios técnicos", detail: "Artículo 28: los libros y papeles de comercio pueden conservarse en cualquier medio técnico (como la digitalización o la microfilmación) que garantice su reproducción exacta, durante diez años." },
   { code: "Ley 1581 / 2012", name: "Protección de datos personales", detail: "Régimen general de protección de datos personales: regula cómo se recogen, tratan y protegen los datos de las personas, incluidos los que reposan en los archivos custodiados." },

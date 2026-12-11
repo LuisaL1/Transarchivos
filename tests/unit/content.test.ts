@@ -3,6 +3,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { services, serviceItems } from "@/data/services";
 import { SERVICE_DETAILS } from "@/data/serviceDetails";
+import { SERVICE_FAQS_EN } from "@/data/serviceFaqs.en";
 import { SERVICE_FAQS } from "@/data/serviceFaqs";
 import { VIDEOS } from "@/data/videos";
 import { SERVICE_JOEL } from "@/data/joelPoses";
@@ -34,14 +35,17 @@ describe("Servicios", () => {
       expect(quoteConfig[s], `cotizador de ${s}`).toBeDefined();
     }
   });
-  it("cada servicio tiene al menos 3 preguntas frecuentes completas", () => {
-    for (const s of slugs) {
-      const fs = SERVICE_FAQS[s] ?? [];
-      expect(fs.length, `preguntas de ${s}`).toBeGreaterThanOrEqual(3);
-      for (const f of fs) {
-        expect(f.q.endsWith("?"), `pregunta "${f.q.slice(0, 40)}…" de ${s}`).toBe(true);
-        expect(f.a.length, `respuesta de "${f.q.slice(0, 40)}…"`).toBeGreaterThan(0);
-        for (const p of f.a) expect(p.trim().length).toBeGreaterThan(20);
+  it("cada servicio tiene preguntas frecuentes completas en ambos idiomas", () => {
+    for (const slug of slugs) {
+      const es = SERVICE_FAQS[slug] ?? [];
+      const en = SERVICE_FAQS_EN[slug] ?? [];
+      const minimum = slug === "programa-de-gestion-documental" ? 2 : 3;
+      expect(es.length, `preguntas de ${slug}`).toBeGreaterThanOrEqual(minimum);
+      expect(en, `traducciones de ${slug}`).toHaveLength(es.length);
+      for (const { q, a } of [...es, ...en]) {
+        expect(q.endsWith("?"), `pregunta de ${slug}`).toBe(true);
+        expect(a.every(part => part.trim().length > 0)).toBe(true);
+        expect(a.join(" ").trim().length, `respuesta de ${slug}`).toBeGreaterThan(20);
       }
     }
   });

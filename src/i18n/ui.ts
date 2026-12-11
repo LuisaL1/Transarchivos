@@ -95,7 +95,7 @@ const es = {
   map: {
     aria: "Central de operaciones en Bogotá", kicker: "Centro de operaciones · Bogotá", title: "La Central de Operaciones Documentales de Transarchivos (respaldos multi-sede)",
     text1: "Desde Bogotá lideramos soluciones de custodia, digitalización y destrucción documental. Disponemos de múltiples centros documentales estratégicamente distribuidos en la ciudad para prevenir la pérdida masiva de información ante desastres o contingencias.",
-    text2: "Nuestras sedes cuentan con laboratorios y sistemas de seguridad para proteger, procesar y administrar activos de información sensible. Garantizamos la ejecución de procesos críticos y la destrucción segura de archivos bajo estricto cumplimiento legal, ambiental y de Hábeas Data.",
+    text2: "Nuestras sedes cuentan con centros documentales para proteger, procesar y administrar activos de información sensible. Garantizamos la ejecución de procesos y la destrucción segura de archivos en cumplimiento de las normas legales y de habeas data.",
     alt: "Mapa de Cundinamarca con Bogotá resaltada y los municipios vecinos", bogota: "Bogotá · Centro de operaciones",
     endKicker: "Gestión documental integral", endTitle: "Más de cuatro décadas liderando la protección de la información empresarial de Colombia",
     endText: "Gestionando el ciclo total de sus archivos bajo los estándares de la normativa colombiana. Nos encargamos de la clasificación, digitalización con OCR, custodia de alta seguridad y destrucción trazable, brindando respaldo legal a su empresa.",
@@ -196,7 +196,7 @@ const en: Ui = {
   map: {
     aria: "Operations centre in Bogotá", kicker: "Operations centre · Bogotá", title: "Transarchivos' Document Operations Centre (multi-site backups)",
     text1: "From Bogotá we lead document storage, scanning and destruction solutions. We have several document centres strategically distributed across the city to prevent the massive loss of information in the event of disasters or contingencies.",
-    text2: "Our sites have laboratories and security systems to protect, process and manage sensitive information assets. We guarantee the execution of critical processes and the secure destruction of records in strict compliance with legal, environmental and Habeas Data requirements.",
+    text2: "Our facilities have document centres that protect, process and manage sensitive information assets. We carry out these processes and securely destroy records in compliance with legal and personal data protection requirements.",
     alt: "Map of Cundinamarca with Bogotá highlighted and the neighbouring municipalities", bogota: "Bogotá · Operations centre",
     endKicker: "Comprehensive records management", endTitle: "More than four decades leading the protection of Colombia's business information",
     endText: "Managing the full cycle of your records under the standards of Colombian regulations. We handle classification, scanning with OCR, high-security storage and traceable destruction, giving your company legal backing.",
